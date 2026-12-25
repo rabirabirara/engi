@@ -1,0 +1,9 @@
+[submodule "engi-mode"]
+	path = engi-mode
+	url = https://github.com/rabirabirara/engi-mode
+[submodule "engi-command"]
+	path = engi-command
+	url = https://github.com/rabirabirara/engi-command
+[submodule "engi-workspace"]
+	path = engi-workspace
+	url = https://github.com/rabirabirara/engi-workspace
